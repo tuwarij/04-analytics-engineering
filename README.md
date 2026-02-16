@@ -1,5 +1,6 @@
 # 04-analytics-engineering
 Homework 
+
 Q1 : 3
 
 Q2 : 2
@@ -33,4 +34,5 @@ WHERE
     service_type = 'Green' 
     AND EXTRACT(YEAR FROM revenue_month) = 2019
     AND EXTRACT(MONTH FROM revenue_month) = 10;
+  
 Q6 :
