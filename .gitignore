@@ -1,3 +1,4 @@
 *.json
 *.parquet
 *.csv.gz
+dbt_internal_packages/
