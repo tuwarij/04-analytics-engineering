@@ -1,7 +1,9 @@
 # 04-analytics-engineering
 Homework 
 Q1 : 3
+
 Q2 : 2
+
 Q3 : 3 
 SELECT count(pickup_zone) FROM `dtc-de-course-484509.nytaxi.fct_monthly_zone_revenue`
 
